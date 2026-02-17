@@ -1,0 +1,6 @@
+@PickNBook.Api_HostAddress = http://localhost:5207
+
+GET {{PickNBook.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
