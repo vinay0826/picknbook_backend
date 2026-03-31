@@ -1,0 +1,18 @@
+# .NET build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local artifacts
+artifacts/
+
+# OS files
+Thumbs.db
+.DS_Store
+PickNBook.Api/onedrive_page.html
